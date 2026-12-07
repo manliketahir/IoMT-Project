@@ -1,0 +1,2406 @@
+{
+    "auto_close": true,
+    "auto_open": false,
+    "auto_start": false,
+    "drawing_grid_size": 25,
+    "grid_size": 75,
+    "name": "CoEIA IoMT",
+    "project_id": "47cea970-52a0-4033-9fe0-0faa878f6e92",
+    "revision": 9,
+    "scene_height": 1000,
+    "scene_width": 2000,
+    "show_grid": false,
+    "show_interface_labels": false,
+    "show_layers": true,
+    "snap_to_grid": false,
+    "supplier": null,
+    "topology": {
+        "computes": [],
+        "drawings": [
+            {
+                "drawing_id": "902c3605-bd0a-4b91-a6c8-bb73f30570e6",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg height=\"790\" width=\"830\"><rect height=\"790\" width=\"830\" fill=\"#3b6ea5\" fill-opacity=\"0.08\" stroke=\"#3b6ea5\" stroke-width=\"2\"/></svg>",
+                "x": -440,
+                "y": -400,
+                "z": 0
+            },
+            {
+                "drawing_id": "e377cdc9-29de-42c9-a78c-5291dd092c59",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg height=\"24\" width=\"405\"><text fill=\"#222222\" fill-opacity=\"1.0\" font-family=\"TypeWriter\" font-size=\"11.0\" font-weight=\"bold\">E2 | MQTT ward broker | plane B | 10.0.0.0/24</text></svg>",
+                "x": -430,
+                "y": -395,
+                "z": 2
+            },
+            {
+                "drawing_id": "61a341a6-c790-44a8-b1da-18feb0efd7eb",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg height=\"790\" width=\"600\"><rect height=\"790\" width=\"600\" fill=\"#3b6ea5\" fill-opacity=\"0.08\" stroke=\"#3b6ea5\" stroke-width=\"2\"/></svg>",
+                "x": 700,
+                "y": -400,
+                "z": 0
+            },
+            {
+                "drawing_id": "0eb49cce-7187-4541-9121-6a66645f89d4",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg height=\"24\" width=\"297\"><text fill=\"#222222\" fill-opacity=\"1.0\" font-family=\"TypeWriter\" font-size=\"11.0\" font-weight=\"bold\">E6 | plane B (ward) | 10.0.6.0/24</text></svg>",
+                "x": 710,
+                "y": -395,
+                "z": 2
+            },
+            {
+                "drawing_id": "f5036f94-824a-415a-8baa-3fafdc99798a",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg height=\"790\" width=\"420\"><rect height=\"790\" width=\"420\" fill=\"#a5503b\" fill-opacity=\"0.08\" stroke=\"#a5503b\" stroke-width=\"2\"/></svg>",
+                "x": 1400,
+                "y": -400,
+                "z": 0
+            },
+            {
+                "drawing_id": "d145eb0d-808e-44f1-9923-1072cb7add50",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg height=\"24\" width=\"333\"><text fill=\"#222222\" fill-opacity=\"1.0\" font-family=\"TypeWriter\" font-size=\"11.0\" font-weight=\"bold\">E6 | plane C (clinical) | 10.0.7.0/24</text></svg>",
+                "x": 1410,
+                "y": -395,
+                "z": 2
+            }
+        ],
+        "links": [
+            {
+                "filters": {},
+                "link_id": "22cf2bf8-14b0-4e67-b66f-9d65e0812d3c",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "3a53ac9c-d355-4693-92b9-8a77cc8be288",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "f7db9fc7-6e21-4088-b85d-d56948c1a465",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "56a0efef-ef6b-400d-bcd7-9c4afb25e19b",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/1"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "341cc1b1-9c76-47b3-ab62-fad882bccfba",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "79b8c412-6fa5-4c17-a4b5-057be8e5a8de",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/2"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 2
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "282bede2-d700-4406-85b7-284cc73f2e48",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "b06defe6-eaff-435f-a586-83994fcfd87a",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/3"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 3
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "d3e12a50-e727-4f79-a278-793339176004",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "f9c3ef74-5d34-487c-93e6-d23e511f3434",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/4"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 4
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "de8a2ea1-27fe-410f-9c98-c3e1e89f0180",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "23133efe-93dd-470c-8ac2-59ad8a5acc57",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/5"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 5
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "12206e1c-ba4b-45ca-ae37-185b8c481ae9",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "dea981e2-42a7-4ef4-8597-99f71eba12a8",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/6"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 6
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "f81a96e5-0a3b-4220-921d-d977b8e30bd4",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "dc1aa484-169d-4b05-860e-5bb291159348",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/7"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 7
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "c987a823-8ed3-4c29-bffc-6583afaf495c",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "89dc15e4-1bcb-4951-8bb2-247948f52188",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/8"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 8
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "a540621b-a683-4ae0-834d-826a6a5352f7",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "09529cec-9f36-410d-a85c-37f1882bf614",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/9"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 9
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "d91b8568-71d8-49db-b0de-5d83f8eb5b5d",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "e7dc1483-a02f-4ab5-9b2f-9ba4a22ffcf3",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/10"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 10
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "e83f6420-b66d-487d-accf-2e60bbe797a9",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "5a04fd05-a5e5-4257-aecb-7fbd34b5297a",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/11"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 11
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "de64f480-407a-4cf3-afbc-0e3715e0f9ed",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "376b4a1d-dcc9-401a-9e8f-5d05dc749962",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/12"
+                        },
+                        "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                        "port_number": 12
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "f8e7aaa3-0965-45c9-861a-f61173279ac6",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "b51addab-f1dc-478b-9b61-42338998d035",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "56463468-1491-420e-97eb-d9f5f1797ad2",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "639da48e-09a7-4736-b3a6-0c9d5bca8d51",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/1"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "3ed84ebe-1db9-4d62-9919-8bc6bc4c55db",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "feddf523-a0a1-4776-a8a0-c0db6dcab413",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/2"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 2
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "6f9447f1-cf3b-48cd-bf66-2719e05fa738",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "8bfbeb7e-dd43-45b0-b65a-ba5ad6d34128",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/3"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 3
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "5d33d609-aca1-4b9d-9b24-b0c60f2fb5b6",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "7ebc1a71-a4e4-4528-9045-0c946885baf4",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/4"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 4
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "a18c3a6f-a0d6-42cb-aa42-d79339de2889",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "a255625a-6b64-443a-815b-03fdfae15f4b",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/5"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 5
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "96e835c3-23b5-4eae-9fc5-8f182e665835",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "ae269320-a280-4f43-a25c-0ad9d0ef7de4",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/6"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 6
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "c771aae8-9c21-4bbb-bd5a-2d8336e459f6",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "b67454dd-4e0b-4aed-b827-7206c127323e",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/7"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 7
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "c43389ae-e1a6-4b5c-89d8-49e44bd64289",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "b2929a99-199e-4c63-b1ca-0e244795b43f",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/8"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 8
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "62e74ffc-114c-47b6-a3f0-47555eaae14e",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "3a2bd01f-8224-4d87-be0e-26989aaf762c",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/9"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 9
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "571cb211-3ec4-4dc3-80e5-e71304374a87",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "2073b50d-6dae-4641-8845-a2a096c9ab95",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/10"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 10
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "d9964d95-c264-4d7d-89b3-a8a79a575928",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "d13dc582-4a78-4610-a494-fdc9fb4ed7f1",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/11"
+                        },
+                        "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                        "port_number": 11
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "293b9f4b-810c-401f-8e3d-82ac46b652dd",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "1/0"
+                        },
+                        "node_id": "d13dc582-4a78-4610-a494-fdc9fb4ed7f1",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "67baf8cb-94ee-404c-af06-ab586c9cbce5",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "f6280be7-2448-415e-83e4-a753c7ef92d4",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "0cff5a69-ae5b-46d2-b621-9bfe13ee50e5",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/1"
+                        },
+                        "node_id": "67baf8cb-94ee-404c-af06-ab586c9cbce5",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "b309795f-cec9-4753-aed5-65fc0aca83a0",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "95827921-d239-42c1-a6ff-bc54698e4f85",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/2"
+                        },
+                        "node_id": "67baf8cb-94ee-404c-af06-ab586c9cbce5",
+                        "port_number": 2
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "b82c3be1-3227-4c3b-ab5f-3ec8c932d37b",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/0"
+                        },
+                        "node_id": "495dbfee-acb7-427e-8470-22d441836c58",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "0/3"
+                        },
+                        "node_id": "67baf8cb-94ee-404c-af06-ab586c9cbce5",
+                        "port_number": 3
+                    }
+                ],
+                "suspend": false
+            }
+        ],
+        "nodes": [
+            {
+                "compute_id": "vm",
+                "console": 5000,
+                "console_auto_start": false,
+                "console_type": "none",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "ward-sw",
+                    "x": 0,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "ward-sw",
+                "node_id": "ce79b680-46f1-4560-8f55-1b0a54f2b6ff",
+                "node_type": "ethernet_switch",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "ports_mapping": [
+                        {
+                            "name": "Ethernet0",
+                            "port_number": 0,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet1",
+                            "port_number": 1,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet2",
+                            "port_number": 2,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet3",
+                            "port_number": 3,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet4",
+                            "port_number": 4,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet5",
+                            "port_number": 5,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet6",
+                            "port_number": 6,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet7",
+                            "port_number": 7,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet8",
+                            "port_number": 8,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet9",
+                            "port_number": 9,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet10",
+                            "port_number": 10,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet11",
+                            "port_number": 11,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet12",
+                            "port_number": 12,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet13",
+                            "port_number": 13,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet14",
+                            "port_number": 14,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet15",
+                            "port_number": 15,
+                            "type": "access",
+                            "vlan": 1
+                        }
+                    ]
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 0,
+                "y": -20,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5001,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "broker",
+                    "x": 7,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "broker",
+                "node_id": "3a53ac9c-d355-4693-92b9-8a77cc8be288",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5002,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "afa8cec865082f55cc189b085f0231331322d8a1abfc4c501ad6a66ed8c8195d",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:53:ac:9c:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 320,
+                "y": -140,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5003,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "collector",
+                    "x": 0,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "collector",
+                "node_id": "56a0efef-ef6b-400d-bcd7-9c4afb25e19b",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5004,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "b27bb170c5593f635f6b4b150660964c1267e5e36c81c7d092ccaf41a097fe71",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:a0:ef:ef:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 320,
+                "y": 120,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5005,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "attacker",
+                    "x": 0,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "attacker",
+                "node_id": "79b8c412-6fa5-4c17-a4b5-057be8e5a8de",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5006,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "58cf6cc1fa130270a880208026cae4cecdf207ba1391b77b80ee0a9ec37f04e3",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:b8:c4:12:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -358,
+                "y": 336,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5007,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "patient-1",
+                    "x": -2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "patient-1",
+                "node_id": "b06defe6-eaff-435f-a586-83994fcfd87a",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5008,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "91a1ba7b3572c564bca31d85caa9c48536b57a2bde746fbc8c0dd8accb91647a",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:6d:ef:e6:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -360,
+                "y": -330,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5009,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "patient-2",
+                    "x": -2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "patient-2",
+                "node_id": "f9c3ef74-5d34-487c-93e6-d23e511f3434",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5010,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "e37cf2b4402c7d211703e6451a0b91ecc2b4b779976fdf042e5d66d46cc349be",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:c3:ef:74:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -360,
+                "y": -268,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5011,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "patient-3",
+                    "x": -2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "patient-3",
+                "node_id": "23133efe-93dd-470c-8ac2-59ad8a5acc57",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5012,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "1e55a01fac73d71d6f41b0a3088538fe7a112d582c16e105dbaaf62422268122",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:13:3e:fe:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -360,
+                "y": -206,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5013,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "patient-4",
+                    "x": -2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "patient-4",
+                "node_id": "dea981e2-42a7-4ef4-8597-99f71eba12a8",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5014,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "0fcf5277325c10585fd447906ebee9a8ab7cf133e56e1c31cdd5c0367e0c0db5",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:a9:81:e2:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -360,
+                "y": -144,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5015,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "patient-5",
+                    "x": -2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "patient-5",
+                "node_id": "dc1aa484-169d-4b05-860e-5bb291159348",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5016,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "b6ed3f4f5ce570718edc0271415bf4d8ce9ae9c08e029ec6fb491f8e1910a6c7",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:1a:a4:84:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -360,
+                "y": -82,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5017,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "patient-6",
+                    "x": -2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "patient-6",
+                "node_id": "89dc15e4-1bcb-4951-8bb2-247948f52188",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5018,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "f1bcc9775f8cc339c5c10153afe3a6d5850b06847473cc60966234c208129b93",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:dc:15:e4:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -360,
+                "y": -20,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5019,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "patient-7",
+                    "x": -2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "patient-7",
+                "node_id": "09529cec-9f36-410d-a85c-37f1882bf614",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5020,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "7d00f39912973878b4580a4af79e79c7853446589ec6275f10d9959e0d469bd3",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:52:9c:ec:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -360,
+                "y": 42,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5021,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "patient-8",
+                    "x": -2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "patient-8",
+                "node_id": "e7dc1483-a02f-4ab5-9b2f-9ba4a22ffcf3",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5022,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "b4b3485a0f5421d3466c7f7525457dd48498ae9a526174da380862409c4af101",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:dc:14:83:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -360,
+                "y": 104,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5023,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "patient-9",
+                    "x": -2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "patient-9",
+                "node_id": "5a04fd05-a5e5-4257-aecb-7fbd34b5297a",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5024,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "54aaa3007008212d9d75f8d251c55ddb86f8fb84368499bdae405397e8ea9781",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:04:fd:05:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -360,
+                "y": 166,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5025,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "patient-10",
+                    "x": -6,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "patient-10",
+                "node_id": "376b4a1d-dcc9-401a-9e8f-5d05dc749962",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5026,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "8eeab8b1b8e11c0da75454e0a4c5d311436e3b6ad2553e86d257e67eb5f9c582",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.0",
+                    "mac_address": "02:42:6b:4a:1d:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -360,
+                "y": 228,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5027,
+                "console_auto_start": false,
+                "console_type": "none",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-ward-sw",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-ward-sw",
+                "node_id": "291fec34-8107-4e62-b238-651e2a17b43e",
+                "node_type": "ethernet_switch",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "ports_mapping": [
+                        {
+                            "name": "Ethernet0",
+                            "port_number": 0,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet1",
+                            "port_number": 1,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet2",
+                            "port_number": 2,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet3",
+                            "port_number": 3,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet4",
+                            "port_number": 4,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet5",
+                            "port_number": 5,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet6",
+                            "port_number": 6,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet7",
+                            "port_number": 7,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet8",
+                            "port_number": 8,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet9",
+                            "port_number": 9,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet10",
+                            "port_number": 10,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet11",
+                            "port_number": 11,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet12",
+                            "port_number": 12,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet13",
+                            "port_number": 13,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet14",
+                            "port_number": 14,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet15",
+                            "port_number": 15,
+                            "type": "access",
+                            "vlan": 1
+                        }
+                    ]
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 980,
+                "y": -20,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5028,
+                "console_auto_start": false,
+                "console_type": "none",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-clin-sw",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-clin-sw",
+                "node_id": "67baf8cb-94ee-404c-af06-ab586c9cbce5",
+                "node_type": "ethernet_switch",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "ports_mapping": [
+                        {
+                            "name": "Ethernet0",
+                            "port_number": 0,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet1",
+                            "port_number": 1,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet2",
+                            "port_number": 2,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet3",
+                            "port_number": 3,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet4",
+                            "port_number": 4,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet5",
+                            "port_number": 5,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet6",
+                            "port_number": 6,
+                            "type": "access",
+                            "vlan": 1
+                        },
+                        {
+                            "name": "Ethernet7",
+                            "port_number": 7,
+                            "type": "access",
+                            "vlan": 1
+                        }
+                    ]
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 1480,
+                "y": -20,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5029,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-broker",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-broker",
+                "node_id": "b51addab-f1dc-478b-9b61-42338998d035",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5030,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "306443a802363b06a19bdc9f9cafa4afa8081c5cdabd8a952810e4601645cf2e",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:1a:dd:ab:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 1180,
+                "y": -260,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5031,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-patient-1",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-patient-1",
+                "node_id": "639da48e-09a7-4736-b3a6-0c9d5bca8d51",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5032,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "5f1060d0be8fb612e39185fa209f007ec301e8ca4251c119d8cd2011068ccfef",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:9d:a4:8e:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 760,
+                "y": -330,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5033,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-patient-2",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-patient-2",
+                "node_id": "feddf523-a0a1-4776-a8a0-c0db6dcab413",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5034,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "3fe79eb0dd26987f9d5bf1b452b9c9f7a9b371645fbb70bae1aca77ff672d953",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:dd:f5:23:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 760,
+                "y": -268,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5035,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-patient-3",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-patient-3",
+                "node_id": "8bfbeb7e-dd43-45b0-b65a-ba5ad6d34128",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5036,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "727f3394e8f2a046321fc484cc8f9afe0cd5b77c1b03c99f1503771cd5fdd39d",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:fb:eb:7e:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 760,
+                "y": -206,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5037,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-patient-4",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-patient-4",
+                "node_id": "7ebc1a71-a4e4-4528-9045-0c946885baf4",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5038,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "3ffe977ebcac699a9d743119976e59e3396a61d40846a74433c216b135524f60",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:bc:1a:71:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 760,
+                "y": -144,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5039,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-patient-5",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-patient-5",
+                "node_id": "a255625a-6b64-443a-815b-03fdfae15f4b",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5040,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "b73ec203f35427bf0103771c8fde7a65fb3545310862cdc774eb2474246f0746",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:55:62:5a:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 760,
+                "y": -82,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5041,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-patient-6",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-patient-6",
+                "node_id": "ae269320-a280-4f43-a25c-0ad9d0ef7de4",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5042,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "f3367cb113f5a454f74354b139665f29f477574a6d7a9c7a11435daf2b0b950e",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:26:93:20:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 760,
+                "y": -20,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5043,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-patient-7",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-patient-7",
+                "node_id": "b67454dd-4e0b-4aed-b827-7206c127323e",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5044,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "9baa7f2591019abf57b11411d05a4b674c3c7005d386512bdb8d6039effe4dfa",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:74:54:dd:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 760,
+                "y": 42,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5045,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-patient-8",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-patient-8",
+                "node_id": "b2929a99-199e-4c63-b1ca-0e244795b43f",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5046,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "45681268d79b7a4745f7f7f01f45f2a215289770854328b370488bf28d0cf319",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:92:9a:99:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 760,
+                "y": 104,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5047,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-patient-9",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-patient-9",
+                "node_id": "3a2bd01f-8224-4d87-be0e-26989aaf762c",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5048,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "7d69a3c8b3e613afba003426327657c61d822d2b51aeae5f54c2f9820519370c",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:2b:d0:1f:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 760,
+                "y": 166,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5049,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-patient-10",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-patient-10",
+                "node_id": "2073b50d-6dae-4641-8845-a2a096c9ab95",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5050,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "8377b5cea11776d691018df2b1870b11d0beeaa6cd621e9b86a8068a7ce58778",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:73:b5:0d:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 760,
+                "y": 228,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5051,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-router",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-router",
+                "node_id": "d13dc582-4a78-4610-a494-fdc9fb4ed7f1",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 2,
+                    "aux": 5052,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "aee641682e2e3af989c8367dd07bea829e8fd28361166be8b588f34824fb9413",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:3d:c5:82:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 1230,
+                "y": -20,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5053,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-gateway",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-gateway",
+                "node_id": "0cff5a69-ae5b-46d2-b621-9bfe13ee50e5",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5054,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "d73cfe0ab029ff8c94d7e908071bcb27382d5a70309a2ec5c72d6b71333c64b5",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:ff:5a:69:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 1680,
+                "y": -260,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5055,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-listener",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-listener",
+                "node_id": "95827921-d239-42c1-a6ff-bc54698e4f85",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5056,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "4ab3d15992dc9ceb9ee9b09b4668c43f79db9ec0fe4ef2837da9e53298aa9fb5",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:82:79:21:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 1680,
+                "y": 60,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5057,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "e6-attacker",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "e6-attacker",
+                "node_id": "495dbfee-acb7-427e-8470-22d441836c58",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5058,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "console_type": "telnet",
+                    "container_id": "ab2902b31a52e3a0f0ca8ed62c6eb270d8f863afd82fe4fd87c2f516784ef122",
+                    "environment": "",
+                    "extra_hosts": null,
+                    "extra_volumes": [],
+                    "image": "iomt-node:1.1",
+                    "mac_address": "02:42:5d:bf:ee:00",
+                    "start_command": "",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/computer.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 1680,
+                "y": 280,
+                "z": 1
+            }
+        ]
+    },
+    "type": "topology",
+    "variables": null,
+    "version": "2.2.61",
+    "zoom": 25
+}

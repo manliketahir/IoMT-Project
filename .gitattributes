@@ -11,4 +11,11 @@ acl     text eol=lf
 *.log   text eol=lf
 *.md    text eol=lf
 
-*.png   binary
+# Binary. The archives under data/ carry checksums in data/CHECKSUMS.sha256,
+# so any line-ending conversion applied to them would be a silent corruption.
+*.png     binary
+*.tar.gz  binary
+*.gz      binary
+
+# The GNS3 project file is JSON that GNS3 rewrites itself; leave it alone.
+*.gns3    -text

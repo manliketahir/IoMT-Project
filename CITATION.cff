@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+title: IoMT Attack and Mitigation Evaluation Environment
+message: >-
+  If you use this environment, its scripts or its datasets, please cite it
+  using the metadata below.
+type: software
+authors:
+  # Before the Zenodo deposit, add `orcid:` and `affiliation:` here if you want
+  # them to appear on the DOI record.
+  - family-names: Minhas
+    given-names: Muhammad Tahir
+repository-code: https://github.com/manliketahir/IoMT-Project
+url: https://github.com/manliketahir/IoMT-Project
+abstract: >-
+  A non-learning evaluation environment for Internet of Medical Things (IoMT)
+  attacks and mitigations, organised as three planes: sensor, ward and
+  clinical. Each experiment measures one security control twice, under a
+  four-condition mitigation-first design: its cost when the system is calm, and
+  its efficacy when the system is under attack. Two experiments are complete.
+  E2 evaluates connection limits, a per-source rate limit, mutual TLS and
+  per-topic ACLs on an MQTT ward broker. E6 evaluates an nftables allow-list,
+  mutual TLS on MLLP and a per-peer connection cap on an HL7 v2 clinical
+  listener. Both run on a GNS3-emulated network with one Docker container per
+  role, and earlier on a single-host loopback harness. The repository contains
+  the full harness, the configuration, the aggregated results, the archived raw
+  per-repetition datasets and the generated figures.
+keywords:
+  - Internet of Medical Things
+  - IoMT
+  - healthcare cybersecurity
+  - testbed
+  - network emulation
+  - GNS3
+  - MQTT
+  - HL7 v2
+  - MLLP
+  - mutual TLS
+  - rate limiting
+  - denial of service
+  - security evaluation
+  - reproducible research
+license: MIT
+version: 1.0.0
+date-released: '2026-12-07'

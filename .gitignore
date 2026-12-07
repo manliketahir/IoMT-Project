@@ -11,31 +11,24 @@ __pycache__/
 *.srl
 *.pem
 
-# Raw per-repetition run data: several thousand regenerable CSVs per sweep.
-# Rebuild with the sweep scripts. Aggregated summaries and plots are tracked.
-plane-b/results/e2a/
-plane-b/results/e2b/
-plane-b/results/e2c/
-plane-b/results/e2d/
-plane-b/results/bc/
-plane-c/results/e6a/
-plane-c/results/e6b/
+# Raw per-repetition run data, as the harness writes it.
+#
+# The sweeps write several thousand CSVs and logs per run directly under the
+# harness tree. Those working directories are not versioned: the archived,
+# checksummed copies in data/ are the versioned form, and the aggregates the
+# analysers derive from them live in results/. See data/README.md.
+scripts/plane-b/results/
+scripts/plane-b/results-gns3/
+scripts/plane-c/results/
+scripts/plane-c/results-gns3/
 results_demo/
 
-# Raw per-repetition GNS3 run data (the same policy: summaries are tracked).
-plane-b/results-gns3/e2*/
-plane-c/results-gns3/e6*/
 # Scratch folders the GNS3 sweeps create on the VM: rejected attempts kept for
 # inspection, validation runs, and archived earlier runs.
 results_invalid/
 results_validate/
 results_soak/
 old_runs/
-
-# Scratch logs from ad-hoc runs
-plane-b/results/*_dbg.log
-plane-b/results/diag.log
-plane-b/results/help.log
 
 # Office lock files
 ~$*

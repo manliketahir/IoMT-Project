@@ -1,0 +1,40 @@
+{
+  "title": "IoMT Attack and Mitigation Evaluation Environment",
+  "description": "<p>A non-learning evaluation environment for Internet of Medical Things (IoMT) attacks and mitigations, organised as three planes: sensor, ward and clinical. Each experiment measures one security control twice, under a four-condition mitigation-first design (<code>baseline</code>, <code>mitig</code>, <code>attack</code>, <code>attack_mitig</code>): its <strong>cost</strong> when the system is calm, and its <strong>efficacy</strong> when the system is under attack. Results are medians over 10 repetitions with bootstrap 95% confidence intervals and Mann-Whitney U tests.</p><p>Two experiments are complete. <strong>E2</strong> evaluates connection limits, a per-source rate limit (nftables), mutual TLS and per-topic ACLs on an MQTT ward broker. <strong>E6</strong> evaluates an nftables allow-list, mutual TLS on MLLP and a per-peer connection cap over a bounded global pool on an HL7 v2 clinical listener reached over MLLP (IHE PCD-01). Both run on a GNS3-emulated network with one Docker container per role on emulated Ethernet, and earlier on a single-host loopback harness.</p><p>This deposit contains the complete harness (components, attack stimuli, mitigation scripts, orchestration and analysis), the configuration files and the GNS3 project that defines the topologies, the aggregated result summaries, the archived and checksummed raw per-repetition datasets, and the generated architecture, topology and result figures. Absolute latencies from the GNS3 environment are corrected for a measured 0.900 virtual-clock factor; both the measured and corrected values are published.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Minhas, Muhammad Tahir"
+    }
+  ],
+  "keywords": [
+    "Internet of Medical Things",
+    "IoMT",
+    "healthcare cybersecurity",
+    "medical device security",
+    "testbed",
+    "network emulation",
+    "GNS3",
+    "MQTT",
+    "Mosquitto",
+    "HL7 v2",
+    "MLLP",
+    "IHE PCD-01",
+    "mutual TLS",
+    "rate limiting",
+    "connection exhaustion",
+    "data integrity",
+    "security evaluation",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/manliketahir/IoMT-Project",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
