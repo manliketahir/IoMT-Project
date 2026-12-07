@@ -1,5 +1,8 @@
 # IoMT Attack and Mitigation Evaluation Environment
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24946589.svg)](https://doi.org/10.5281/zenodo.24946589)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A non-learning evaluation environment for Internet of Medical Things (IoMT)
 attacks and the mitigations against them. The environment is organised as three
 planes — sensor, ward and clinical — and each experiment measures two things for
@@ -370,9 +373,25 @@ anywhere else.
 
 ## Citation
 
-If you use this environment or its data, please cite it. See
-[CITATION.cff](CITATION.cff); GitHub renders a ready-made citation from that
-file through "Cite this repository".
+This environment is archived on Zenodo. If you use it or its data, please cite
+it.
+
+> Minhas, M. T. (2026). *IoMT Attack and Mitigation Evaluation Environment*
+> (Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24946590
+
+Two DOIs exist, and they are not interchangeable:
+
+| DOI | Resolves to | Use it when |
+|---|---|---|
+| [10.5281/zenodo.24946589](https://doi.org/10.5281/zenodo.24946589) | all versions — always the latest | referring to the project in general; this is the badge above |
+| [10.5281/zenodo.24946590](https://doi.org/10.5281/zenodo.24946590) | version 1.0.0 exactly | citing the specific code and data behind the results reported here |
+
+**Cite the version DOI in a paper.** The numbers in this README were produced by
+the code and data in release 1.0.0; the all-versions DOI will move when a later
+release is published, and would no longer point at what you measured.
+
+[CITATION.cff](CITATION.cff) carries the same metadata, and GitHub renders a
+ready-made citation from it through "Cite this repository".
 
 ## License
 

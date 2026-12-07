@@ -5,8 +5,8 @@ message: >-
   using the metadata below.
 type: software
 authors:
-  # Before the Zenodo deposit, add `orcid:` and `affiliation:` here if you want
-  # them to appear on the DOI record.
+  # Adding `orcid:` and `affiliation:` here propagates to the Zenodo record of
+  # the NEXT release; the 1.0.0 record was deposited without them.
   - family-names: Minhas
     given-names: Muhammad Tahir
 repository-code: https://github.com/manliketahir/IoMT-Project
@@ -42,3 +42,14 @@ keywords:
 license: MIT
 version: 1.0.0
 date-released: '2026-12-07'
+# The version DOI, for citing exactly this release. The all-versions
+# ("concept") DOI, 10.5281/zenodo.24946589, always resolves to the latest
+# release and is the one in the README badge.
+doi: 10.5281/zenodo.24946590
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24946590
+    description: Version 1.0.0 of this software
+  - type: doi
+    value: 10.5281/zenodo.24946589
+    description: All versions of this software (concept DOI)

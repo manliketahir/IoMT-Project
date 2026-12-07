@@ -2,6 +2,8 @@
 
 **IoMT Attack and Mitigation Evaluation Environment**
 Release 1.0 · 7 December 2026
+DOI: [10.5281/zenodo.24946590](https://doi.org/10.5281/zenodo.24946590) (this version) ·
+[10.5281/zenodo.24946589](https://doi.org/10.5281/zenodo.24946589) (all versions)
 
 This is the consolidated account of what was built, how it was measured, what
 it found, and what it does not support. It is the entry point to the written
