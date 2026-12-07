@@ -21,15 +21,22 @@ repository.
 
 ```bash
 pip install matplotlib numpy
-python scripts/figures/make_architecture_figure.py   # figures/architecture.*
 python scripts/figures/make_topology_figures.py      # figures/topology-*.*
 python scripts/figures/plot_e6.py                    # figures/{gns3,loopback}/e6*.png
+bash   scripts/figures/build_architecture.sh         # figures/architecture.*
 ```
 
 The topology figures are rendered from
 [`experiments/gns3-project/CoEIA-IoMT.gns3`](../experiments/gns3-project/CoEIA-IoMT.gns3),
 the same project file GNS3 loads. The E6 plots are rendered from the summaries
 in [`results/`](../results/).
+
+The architecture figure is the exception: its source is
+[`scripts/figures/architecture.tex`](../scripts/figures/architecture.tex), the
+progress report's Figure 1 extracted verbatim, so building it needs a LaTeX
+distribution with TikZ (`arrows.meta`, `fit`, `backgrounds`) and `pdftocairo`.
+The rendered PNG and SVG are committed, so you only need this if you change the
+diagram — and if you do, change it in the report too.
 
 The E2 plots come from the analysers rather than a standalone script, so they
 need path 2.

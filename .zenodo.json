@@ -10,6 +10,13 @@
       "name": "Minhas, Muhammad Tahir"
     }
   ],
+  "contributors": [
+    {
+      "name": "Saleem, Kashif",
+      "type": "Supervisor",
+      "affiliation": "Center of Excellence in Information Assurance (CoEIA), King Saud University"
+    }
+  ],
   "keywords": [
     "Internet of Medical Things",
     "IoMT",

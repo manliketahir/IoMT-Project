@@ -9,6 +9,15 @@ authors:
   # the NEXT release; the 1.0.0 record was deposited without them.
   - family-names: Minhas
     given-names: Muhammad Tahir
+# Supervisor: Dr Kashif Saleem, Center of Excellence in Information Assurance
+# (CoEIA), King Saud University.
+#
+# He is recorded as a contributor with the role "Supervisor" in .zenodo.json,
+# which is the file Zenodo reads when archiving a GitHub release — and which
+# takes precedence over this one. He is deliberately not listed above: CFF
+# 1.2.0 has no `contributors` key and rejects unknown keys, so the only way to
+# name him here would be as an author, which asserts authorship rather than
+# supervision. Move him into `authors` only if that is the intended claim.
 repository-code: https://github.com/manliketahir/IoMT-Project
 url: https://github.com/manliketahir/IoMT-Project
 abstract: >-

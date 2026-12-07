@@ -9,7 +9,16 @@ planes — sensor, ward and clinical — and each experiment measures two things
 one security control: its **cost** when the system is calm, and its **efficacy**
 when the system is under attack.
 
-![Three-plane architecture](figures/architecture.png)
+![The three-plane environment](figures/architecture.png)
+
+*Solid arrows are legitimate data flow, dashed arrows are attacker actions, and
+the thin line joins Open vSwitch to its SDN controller. In each plane the
+attacker's position is the dashed box below the components, the mitigations
+evaluated there are on the right, and the measurement points are in italics on
+the left. The vertical dashed path is E5, lateral movement from a compromised
+border host into the clinical segment. This is Figure 1 of the progress report,
+built from the same TikZ source
+([`scripts/figures/architecture.tex`](scripts/figures/architecture.tex)).*
 
 Every experiment uses the same four-condition, mitigation-first design:
 
@@ -36,25 +45,48 @@ figures from different planes are directly comparable.
 > The original single-host loopback harness is **retired**; its results (at
 > 10/30/60 patients) are kept below as the earlier-stage results.
 
-**Current work**
+Seven experiments are planned, laid out across the three planes exactly as the
+figure above shows them. **Two are complete.**
 
-| Experiment | Plane | Control evaluated | Status |
+### Plane A — sensor
+
+Contiki-NG motes under Cooja. **Not implemented**; the build plan is in
+[docs/plane-a-guide.md](docs/plane-a-guide.md).
+
+| | Attack | Control evaluated | Status |
 |---|---|---|---|
-| **E2** | **B — ward** | **Connection limits, mutual TLS, ACLs** | **Complete**: loopback (E2a–E2d, 10/30/60 patients) and GNS3 (E2a, E2b, 10 patients) |
-| **E6** | **C — clinical** | **Allow-list, mutual TLS on MLLP, per-peer cap** | **Complete**: loopback (E6a, E6b, 30 patients) and GNS3 (E6a, E6b, 10 patients) |
+| **E1** | RPL decreased-rank and blackhole, separately and combined | Trust-based isolation with rank validation | Needs the Contiki-NG / Cooja sensor plane |
+| **E7** | Falsified readings injected through the bridge by a rogue mote | OSCORE mote↔bridge, identity-to-topic binding, plausible-range check | Needs the sensor plane and the A–B bridge |
 
-**Future work**
+### Plane B — ward
 
-| Experiment | Plane | Control evaluated | Depends on |
+MQTT over Mosquitto. The attacker is a container on the ward segment.
+
+| | Attack | Control evaluated | Status |
 |---|---|---|---|
-| E1 | A — sensor | Trust-based isolation | The Contiki-NG / Cooja sensor plane |
-| E3 | B — ward | SDN IP–MAC binding | Open vSwitch + SDN controller in the GNS3 network |
-| E4 | C — clinical | Tiered DDS Security | An OpenICE/DDS deployment |
-| E5 | B → C | Ward segmentation, lateral movement | Open vSwitch + SDN controller in the GNS3 network |
-| E7 | A — sensor | OSCORE, identity binding at the bridge | The sensor plane |
+| **E2** | Connection exhaustion; malformed frames; unauthorised publish | Connection cap, per-source rate limit (nftables), mutual TLS, per-topic ACL | ✅ **Complete** — loopback (E2a–E2d, 10/30/60 patients) and GNS3 (E2a, E2b, 10 patients) |
+| **E3** | Spoofed IP–MAC pairings on the ward segment | SDN IP–MAC binding | Needs Open vSwitch + an SDN controller |
+| **E5** | Lateral movement from a compromised border host into the clinical segment | Ward segmentation policy | Needs Open vSwitch + an SDN controller |
+
+### Plane C — clinical
+
+HL7 v2 over MLLP (IHE PCD-01), and the DDS stage that is not yet deployed.
+
+| | Attack | Control evaluated | Status |
+|---|---|---|---|
+| **E4** | Rogue DDS participants | Tiered DDS Security | Needs an OpenICE/DDS deployment |
+| **E6** | Result tampering (forged `ORU^R01`); connection exhaustion | nftables allow-list, mutual TLS on MLLP, per-peer connection cap over a bounded global pool | ✅ **Complete** — loopback (E6a, E6b, 30 patients) and GNS3 (E6a, E6b, 10 patients) |
+
+### The boundary between them
 
 The ward → clinical boundary run is implemented and has a first preliminary
-result (3 repetitions; the completed experiments use 10).
+result (3 repetitions; the completed experiments use 10). It is the measurement
+path E5 will eventually be run across — see
+[experiments/bc-boundary/](experiments/bc-boundary/).
+
+Two pieces of infrastructure gate the five remaining experiments: **Open
+vSwitch with an SDN controller** in the GNS3 network (E3, E5), and an
+**OpenICE/DDS deployment** (E4). E1 and E7 need the sensor plane stood up.
 
 ---
 
@@ -280,7 +312,7 @@ Full instructions, for both environments and for a fresh machine, are in
 
 ```bash
 # Figures, from the committed results — no testbed needed
-python scripts/figures/make_architecture_figure.py
+bash scripts/figures/build_architecture.sh
 python scripts/figures/make_topology_figures.py
 python scripts/figures/plot_e6.py
 ```

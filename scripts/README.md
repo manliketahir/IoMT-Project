@@ -105,7 +105,7 @@ results.
 | [`plane-c/analyze_e6.py`](plane-c/analyze_e6.py) | The E6 summary — CSV only |
 | [`figures/plot_e6.py`](figures/plot_e6.py) | The E6 plots, which `analyze_e6.py` does not draw. Reads the committed summaries |
 | [`figures/make_topology_figures.py`](figures/make_topology_figures.py) | The E2 and E6 topology figures, from the GNS3 project file |
-| [`figures/make_architecture_figure.py`](figures/make_architecture_figure.py) | The three-plane architecture figure |
+| [`figures/architecture.tex`](figures/architecture.tex) + [`build_architecture.sh`](figures/build_architecture.sh) | The three-plane architecture figure. The TikZ source is the progress report's Figure 1, extracted verbatim, so the README and the report show one diagram rather than two drawings of the same thing |
 
 ## Clock logs
 

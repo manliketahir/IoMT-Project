@@ -5,7 +5,7 @@ is a screenshot taken during the build. Nothing is hand-drawn, so all of it
 regenerates identically from a clean clone:
 
 ```bash
-python scripts/figures/make_architecture_figure.py   # architecture.*
+bash   scripts/figures/build_architecture.sh     # architecture.*  (needs LaTeX)
 python scripts/figures/make_topology_figures.py      # topology-*.*
 python scripts/figures/plot_e6.py                    # gns3/e6*.png, loopback/e6*.png
 python3 scripts/plane-b/analyze.py                   # loopback/e2*.png
@@ -13,13 +13,15 @@ python3 scripts/plane-b/analyze_gns3.py e2           # gns3/e2*.png
 ```
 
 The last two need the raw data unpacked from [`../data/`](../data/); the first
-three read only the committed summaries and the GNS3 project file.
+three read only committed inputs — the TikZ source, the GNS3 project file and
+the result summaries. The architecture figure is the only one that needs a
+LaTeX distribution, because its source is the progress report's own figure.
 
 ## Architecture and topology
 
 | File | What it shows | Generated from |
 |---|---|---|
-| `architecture.png` / `.svg` | The three-plane architecture: which planes exist, which experiments run on them, which controls each evaluates, and what is still pending. The figure in the top-level README | `make_architecture_figure.py` |
+| `architecture.png` / `.svg` | The three-plane environment: the data path through all three planes, each plane's attacker position, the mitigations evaluated there, and the measurement points. The figure in the top-level README | `architecture.tex`, via `build_architecture.sh` |
 | `topology-e2-gns3.png` / `.svg` | The E2 network: broker, collector, attacker and 10 patients on one switched segment, `10.0.0.0/24` | the GNS3 project file |
 | `topology-e6-gns3.png` / `.svg` | The E6 network: ward segment `10.0.6.0/24` and clinical segment `10.0.7.0/24`, joined by a router | the GNS3 project file |
 

@@ -32,3 +32,8 @@ old_runs/
 
 # Office lock files
 ~$*
+
+# LaTeX by-products from scripts/figures/build_architecture.sh
+*.aux
+scripts/figures/*.log
+scripts/figures/architecture.pdf

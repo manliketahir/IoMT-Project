@@ -1,0 +1,88 @@
+% Standalone source for the three-plane architecture figure.
+%
+% This is the SAME TikZ picture as Figure 1 of the progress report
+% (10-progress-report.tex), extracted verbatim so the README and the report
+% show one diagram rather than two drawings of the same thing. Keep the two in
+% step: if the figure changes in the report, re-extract it here.
+%
+% Build (needs a LaTeX distribution with TikZ):
+%     pdflatex -interaction=nonstopmode architecture.tex
+%     pdftocairo -png -r 200 -singlefile architecture.pdf ../../figures/architecture
+%     pdftocairo -svg architecture.pdf ../../figures/architecture.svg
+%
+% scripts/figures/build_architecture.sh does all three steps.
+
+\documentclass[border=6pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,fit,backgrounds}
+\begin{document}
+\begin{tikzpicture}[x=1cm, y=1cm, font=\scriptsize,
+  dev/.style={draw, rounded corners, align=center, minimum height=9mm, text width=17mm, fill=black!3},
+  atk/.style={draw, dashed, thick, align=center, minimum height=9mm, text width=17mm, fill=black!10},
+  mit/.style={draw, very thick, rounded corners, align=center, minimum height=9mm, text width=26mm, fill=black!8},
+  ptitle/.style={font=\bfseries\scriptsize, anchor=west},
+  band/.style={rounded corners, draw, thick, inner sep=0pt},
+  flow/.style={-{Latex[length=2mm]}, thick},
+  atkflow/.style={-{Latex[length=2mm]}, dashed, thick},
+  meas/.style={font=\scriptsize\itshape, align=left, anchor=north west, text width=17mm},
+  lbl/.style={font=\scriptsize, fill=white, inner sep=1.5pt}]
+\def\xL{0} \def\xR{15.2}
+\def\yA{-1.15} \def\yB{-5.15} \def\yC{-9.15}
+\def\gAB{-3.45} \def\gBC{-7.45}
+\def\cI{3.2} \def\cII{5.6} \def\cIII{8.0} \def\cIV{10.4} \def\cM{13.3}
+\def\xM{0.25}
+\begin{scope}[on background layer]
+\node[band, fill=black!2, fit={(\xL,\yA+1.25) (\xR,\yA-1.85)}] {};
+\node[band, fill=black!4, fit={(\xL,\yB+1.25) (\xR,\yB-1.85)}] {};
+\node[band, fill=black!6, fit={(\xL,\yC+1.25) (\xR,\yC-1.85)}] {};
+\end{scope}
+\node[ptitle] at (\xM,\yA+0.9) {Plane A: sensor};
+\node[ptitle] at (\xM,\yB+0.9) {Plane B: ward};
+\node[ptitle] at (\xM,\yC+0.9) {Plane C: clinical};
+\node[meas] at (\xM,\yA+0.45) {radio energy, PDR, parent switches, control msgs};
+\node[meas] at (\xM,\yB+0.45) {flow latency, capture, rule counts, broker load};
+\node[meas] at (\xM,\yC+0.45) {alarm latency, handshake, access, HL7 availability};
+\node[dev] (m1) at (\cI,\yA) {Mote (patient monitor)};
+\node[dev] (m2) at (\cII,\yA) {Mote};
+\node[dev] (m3) at (\cIII,\yA) {Mote};
+\node[dev] (br) at (\cIV,\yA) {Border router};
+\node[mit] at (\cM,\yA) {E1: trust-based isolation\\E7: OSCORE and identity binding at the bridge};
+\node[atk] (am) at (\cI,\yA-1.3) {Attacker mote (E1, E7)};
+\draw[flow] (m1) -- (m2);
+\draw[flow] (m2) -- (m3);
+\draw[flow] (m3) -- (br);
+\draw[atkflow] (am) -- (m1);
+\node[dev] (bh) at (\cIV,\yB) {Border host (\texttt{tunslip6}, CoAP--MQTT bridge)};
+\node[dev] (mq) at (\cIII,\yB) {MQTT broker};
+\node[dev] (ovs) at (\cII,\yB) {Open vSwitch};
+\node[dev] (ad) at (\cI,\yB) {MQTT--DDS adapter};
+\node[dev] (sdn) at (\cII,\yB-1.3) {SDN controller};
+\node[mit] at (\cM,\yB) {E2: limits, mutual TLS, ACLs\\E3: IP--MAC binding\\E5: segmentation};
+\node[atk] (ac) at (\cIII,\yB-1.3) {Attacker container (E2, E3)};
+\draw[flow] (bh) -- (mq);
+\draw[flow] (mq) -- (ovs);
+\draw[flow] (ovs) -- (ad);
+\draw[thin] (sdn) -- (ovs);
+\draw[atkflow] (ac) -- (mq);
+\node[dev] (oi) at (\cI,\yC) {OpenICE over DDS};
+\node[dev] (gw) at (\cII,\yC) {HL7 gateway (IHE PCD-01)};
+\node[dev] (hl) at (\cIII,\yC) {HL7~v2 listener};
+\node[dev] (cc) at (\cIV,\yC) {Clinical consumer};
+\node[mit] at (\cM,\yC) {E4: tiered DDS Security\\E6: allow-list, mutual TLS on MLLP};
+\node[atk] (ap) at (\cI,\yC-1.3) {Rogue participants (E4)};
+\node[atk] (ah) at (\cIII,\yC-1.3) {HL7 attacker (E6)};
+\draw[flow] (oi) -- (gw);
+\draw[flow] (gw) -- (hl);
+\draw[flow] (hl) -- (cc);
+\draw[atkflow] (ap) -- (oi);
+\draw[atkflow] (ah) -- (hl);
+\draw[flow] (br.south) -- (bh.north);
+\node[lbl, anchor=west] at (\cIV+0.1,\gAB) {CoAP over 6LoWPAN, via \texttt{tunslip6}};
+\draw[flow] (ad.south) -- (oi.north);
+\node[lbl, anchor=west] at (\cI+0.1,\gBC) {MQTT to DDS};
+\draw[atkflow] (bh.south) -- (cc.north);
+\node[lbl] at (\cIV,\gBC) {E5: lateral movement};
+\end{tikzpicture}
+\end{document}

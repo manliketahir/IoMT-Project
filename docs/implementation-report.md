@@ -53,7 +53,15 @@ yet exist.
 
 ## 2. What was built
 
-![Three-plane architecture](../figures/architecture.png)
+![The three-plane environment](../figures/architecture.png)
+
+*Figure 1 of the progress report. Solid arrows are legitimate data flow, dashed
+arrows are attacker actions. In each plane the attacker's position is the dashed
+box below the components, the mitigations evaluated there are on the right, and
+the measurement points are in italics on the left. The vertical dashed path is
+E5. Planes B and C carry the measured results; plane A, the SDN layer and the
+DDS stage are drawn because they are part of the design, not because they are
+built.*
 
 ### Plane B — the ward
 
