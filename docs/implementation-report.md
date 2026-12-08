@@ -29,9 +29,13 @@ system is under attack.
 | **E2** | B — ward | Mosquitto MQTT broker | connection cap, per-source rate limit (nftables), mutual TLS, per-topic ACL | loopback (E2a–E2d, 10/30/60 patients), GNS3 (E2a, E2b, 10 patients) |
 | **E6** | C — clinical | HL7 v2 listener over MLLP | nftables allow-list, mutual TLS on MLLP, per-peer connection cap over a bounded global pool | loopback (30 patients), GNS3 (10 patients) |
 
-A ward → clinical boundary run exists in preliminary form (3 repetitions).
-E1, E3, E4, E5 and E7 are designed but blocked on infrastructure that does not
-yet exist.
+Each of those is measured within a single plane: E2 attacks the ward broker and
+E6 attacks the clinical listener, so neither is a cross-plane experiment.
+Separately from both, a ward → clinical boundary run exists in preliminary form
+(3 repetitions). It is a third run with its own code path, measuring the whole
+path to a clinical consumer, which the E2 analysis cannot do because it stops
+at the broker ([§5.4](#54-the-ward--clinical-boundary)). E1, E3, E4, E5 and E7
+are designed but blocked on infrastructure that does not yet exist.
 
 **The three findings that matter most:**
 
@@ -330,12 +334,43 @@ loopback broker used TLS 1.2.
 
 ### 5.4 The ward → clinical boundary
 
-Preliminary: 3 repetitions, against the completed experiments' 10. End-to-end
-delivery is 1.00 under both the plain and hardened postures, and the latencies
-(0.493 ms against 0.491 ms) have overlapping confidence intervals. **This
-supports no claim in either direction** and is published because the
-measurement path works, not because the numbers settle anything. See
+This is not E2 or E6 crossing planes. It is a third run, driven by
+[`run_bc.py`](../scripts/plane-b/run_bc.py), which chains plane B's components
+to a stub consumer so that delivery and latency can be measured along the whole
+path rather than stopping at the broker:
+
+```
+patient.py → ward broker → adapter.py → clinical_stub.py
+            └── plane B ──┘   pivot    └─ plane C (stub) ─┘
+```
+
+The run reuses E2's patient monitors and broker configurations, so the workload
+is identical to the E2 sweep and the two sets of numbers are comparable. The
+adapter is the only process attached to both sides, acting as an MQTT client on
+the ward side and a socket client on the clinical side; it also timestamps each
+reading as it pivots, which is what allows the end-to-end latency to be
+separated into a ward leg (patient → adapter, 0.400 ms) and a bridge leg
+(adapter → consumer, 0.089–0.091 ms).
+
+The run is preliminary, at 3 repetitions against the completed experiments' 10.
+End-to-end delivery is 1.00 under both the plain and the hardened posture, and
+the latencies (0.493 ms against 0.491 ms) have overlapping confidence
+intervals, so the result supports no claim in either direction. It is reported
+because the measurement path works, not because the numbers settle anything.
+
+Two limits bound what the run establishes. The clinical end is
+[`clinical_stub.py`](../scripts/plane-b/src/clinical_stub.py), which is not
+OpenICE/DDS and not the HL7 listener, and the segment crossing is a plain TCP
+socket on loopback, so the bridge-leg figure is not what a real segment hop
+costs. Further detail is in
 [experiments/bc-boundary/](../experiments/bc-boundary/).
+
+This report also keeps two distinctions separate. E6 on GNS3 is deployed across
+the ward and clinical segments, which are joined by a router; however, what it
+tests, namely the MLLP hop and the attacker, is wholly inside plane C.
+Spanning a boundary and testing one are separate claims. The experiment that
+attacks across a boundary is E5, lateral movement from a compromised border
+host into the clinical segment, which is not implemented.
 
 ---
 

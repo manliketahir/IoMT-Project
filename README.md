@@ -77,12 +77,44 @@ HL7 v2 over MLLP (IHE PCD-01), and the DDS stage that is not yet deployed.
 | **E4** | Rogue DDS participants | Tiered DDS Security | Needs an OpenICE/DDS deployment |
 | **E6** | Result tampering (forged `ORU^R01`); connection exhaustion | nftables allow-list, mutual TLS on MLLP, per-peer connection cap over a bounded global pool | ✅ **Complete** — loopback (E6a, E6b, 30 patients) and GNS3 (E6a, E6b, 10 patients) |
 
-### The boundary between them
+### The boundary between them, and what 'cross-plane' does not mean here
 
-The ward → clinical boundary run is implemented and has a first preliminary
-result (3 repetitions; the completed experiments use 10). It is the measurement
-path E5 will eventually be run across — see
-[experiments/bc-boundary/](experiments/bc-boundary/).
+Each completed experiment is measured within a single plane. E2 attacks the
+ward broker and E6 attacks the clinical listener; neither is a cross-plane
+experiment, and neither is presented as one.
+
+Separately from both, a ward → clinical boundary run measures delivery and
+latency along the whole path from a bedside monitor to a clinical consumer,
+which the E2 analysis cannot do because it stops at the broker. It is a third
+run with its own code path ([`run_bc.py`](scripts/plane-b/run_bc.py)), not a
+mode of E2 or E6:
+
+```
+patient.py → ward broker → adapter.py → clinical_stub.py
+            └── plane B ──┘   pivot    └─ plane C (stub) ─┘
+```
+
+The run reuses E2's patient monitors and broker configurations, so the workload
+is identical and the two sets of numbers are comparable; the adapter also
+timestamps each reading as it pivots, which is what allows the end-to-end
+latency to be separated into a ward leg and a bridge leg. Two limits bound what
+the run establishes. The clinical end is
+[`clinical_stub.py`](scripts/plane-b/src/clinical_stub.py), which is not
+OpenICE/DDS and not the HL7 listener, and the segment crossing is a plain TCP
+socket on loopback. At 3 repetitions, with overlapping confidence intervals,
+the run establishes the measurement path rather than a result. Further detail
+is in [experiments/bc-boundary/](experiments/bc-boundary/).
+
+Two further distinctions are kept separate here:
+
+- E6 on GNS3 is deployed across two segments; however, it is tested within one.
+  The ward (`10.0.6.0/24`) and clinical (`10.0.7.0/24`) segments are joined by
+  a router and the gateway's MQTT subscription crosses it, yet the MLLP hop
+  under test and the attacker are both inside plane C. Spanning a boundary and
+  testing one are separate claims, and only the second is made here.
+- E5 is the experiment that attacks across a boundary, namely lateral movement
+  from a compromised border host into the clinical segment, shown as the
+  vertical dashed path in the figure above. It is not implemented.
 
 Two pieces of infrastructure gate the five remaining experiments: **Open
 vSwitch with an SDN controller** in the GNS3 network (E3, E5), and an
@@ -270,10 +302,17 @@ processes almost no messages.
 | plain | 1.00 | 0.493 | 0.400 | 0.091 |
 | hardened | 1.00 | 0.491 | 0.400 | 0.089 |
 
-No measurable difference between postures at 3 repetitions; the confidence
-intervals overlap, so this supports no claim in either direction. The clinical
-consumer here is a stub, not OpenICE/DDS: it establishes the boundary and the
-measurement path, nothing about clinical middleware.
+This is a separate run from E2 and E6, not a mode of either, as described in
+[the boundary section above](#the-boundary-between-them-and-what-cross-plane-does-not-mean-here).
+The two legs are separated at the adapter, which timestamps each reading as it
+pivots from the ward side to the clinical side.
+
+There is no measurable difference between the postures at 3 repetitions; the
+confidence intervals overlap, so this supports no claim in either direction.
+The clinical consumer here is a stub rather than OpenICE/DDS, and the crossing
+is a loopback TCP socket, so the run establishes the boundary and the
+measurement path, and nothing regarding clinical middleware or what a real
+segment hop costs.
 
 </details>
 
