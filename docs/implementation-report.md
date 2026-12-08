@@ -22,12 +22,15 @@ Every experiment measures one control twice, under the same four-condition
 design: what it costs when the system is calm, and what it achieves when the
 system is under attack.
 
-**Two experiments are complete**, each on two environments.
+**Two experiments are complete.** The results of record are from a GNS3-emulated
+network. A single-host loopback harness was used for initial testing while the
+experiments were developed; it is **deprecated**, and its results are reported
+only as initial-testing results.
 
 | | Plane | Target | Controls evaluated | Environments |
 |---|---|---|---|---|
-| **E2** | B — ward | Mosquitto MQTT broker | connection cap, per-source rate limit (nftables), mutual TLS, per-topic ACL | loopback (E2a–E2d, 10/30/60 patients), GNS3 (E2a, E2b, 10 patients) |
-| **E6** | C — clinical | HL7 v2 listener over MLLP | nftables allow-list, mutual TLS on MLLP, per-peer connection cap over a bounded global pool | loopback (30 patients), GNS3 (10 patients) |
+| **E2** | B — ward | Mosquitto MQTT broker | connection cap, per-source rate limit (nftables), mutual TLS, per-topic ACL | GNS3 (E2a, E2b, 10 patients). Initial testing on loopback: E2a–E2d, 10/30/60 patients |
+| **E6** | C — clinical | HL7 v2 listener over MLLP | nftables allow-list, mutual TLS on MLLP, per-peer connection cap over a bounded global pool | GNS3 (10 patients). Initial testing on loopback: 30 patients |
 
 Each of those is measured within a single plane: E2 attacks the ward broker and
 E6 attacks the clinical listener, so neither is a cross-plane experiment.
@@ -47,7 +50,8 @@ are designed but blocked on infrastructure that does not yet exist.
 2. **Source-based rate limiting recovers only part of what it protects.**
    E2d restores delivery from 0.00 to 0.63, not to 1.00. A per-source rate
    limit slows how fast a source may open *new* connections; it does not evict
-   a flood that is already seated.
+   a flood that is already seated. This is an initial-testing result: E2d has
+   run only on the deprecated loopback harness so far.
 3. **Measurement design decided two results.** The original E2 could not
    produce an efficacy *p*-value at all, and the first E6b build could not
    starve its target. Both were failures of the experiment, not of the
@@ -93,20 +97,23 @@ Designed in [plane-a-guide.md](plane-a-guide.md) — Contiki-NG motes under
 Cooja, RPL rank and blackhole attacks, trust-based isolation — but **not
 implemented**. E1 and E7 depend on it.
 
-### Two environments
+### Two environments: initial testing and the platform of record
 
-| | Loopback | GNS3 |
+| | Loopback — initial testing | GNS3 — platform of record |
 |---|---|---|
 | Placement | all components on one host, over the loopback interface with `--bind` aliases | one Docker container per role, each with its own address on emulated Ethernet |
 | Launch | local processes | `docker exec` into containers; results collected with `docker cp` |
 | Scales | 10, 30, 60 patients | 10 patients |
-| Status | **retired** | current platform for all further work |
+| Status | **deprecated**; used only for initial testing | all results of record and all further work |
 
 The experiment design, metrics and analysis are identical across both, so
 results stay comparable. Only the harness that places and drives the components
 is new. The loopback scripts were left untouched apart from one bug fix
 ([§6.4](#64-attack_malformedpy-mislabelled-its-outcome-under-tls-13)), so the
-earlier results remain valid.
+initial-testing results remain valid as initial-testing results. They are kept
+because they cover what GNS3 has not yet been run at — three scales, and
+sub-experiments E2c and E2d — and they are labelled as such wherever they are
+quoted below.
 
 ---
 
@@ -259,7 +266,7 @@ are in [`results/`](../results/). What follows is what they mean.
 
 **Cost is real but small, and it scales.** On GNS3 at 10 patients the E2a cap
 costs +0.011 ms (*p* = 0.031) and the E2b mutual-TLS-plus-ACL posture +0.133 ms
-(*p* = 0.00018). On loopback the combined hardened posture costs about 0.06 ms
+(*p* = 0.00018). In initial testing on loopback, the combined hardened posture costs about 0.06 ms
 and 0.34 points of broker CPU at 60 patients (*p* = 0.00018), but at 10 patients
 the same difference is not significant (*p* = 0.47) — so the cost figure is
 scale-sensitive and should never be quoted without its scale.
@@ -276,6 +283,12 @@ of the patients. Delivery can then fall, and does:
 | `attack_mitig` | **0.63** | 337 established, 63 refused |
 
 *p* = 2.43 × 10⁻⁵ for efficacy; cost when calm is nil (*p* = 1).
+
+These E2d figures are **initial-testing results** from the deprecated loopback
+harness at 60 patients: E2d has not yet been re-run on GNS3. The fix it
+demonstrates is to the measurement design rather than to the environment, and
+the GNS3 harness already supports it; re-running it there is the first item of
+future work ([§9](#9-status-and-next-steps)).
 
 **Recovery is partial, and that is the finding.** 0.63 is not 1.00. A
 per-source rate limit throttles how fast one source may open new connections;
@@ -311,7 +324,7 @@ flood's source is confined to 20 slots, 280 of its attempts are refused, and
 the gateway delivers **everything** — 0.00 → 1.00, *p* = 1.59 × 10⁻⁵. The cap
 costs nothing measurable when calm: +0.006 ms, *p* = 0.17.
 
-Listener CPU *falls* under this attack, 1.43 % → 0.78 % on loopback. That is
+In initial testing on loopback, listener CPU *falls* under this attack, 1.43 % → 0.78 %. That is
 the outage, not efficiency: the listener is holding idle sockets and processing
 almost no messages. A CPU graph alone would read it backwards.
 
@@ -322,15 +335,18 @@ this is indicative rather than controlled.
 
 ### 5.3 Across protocols
 
-On loopback, mutual TLS costs **+0.06 ms on MQTT** and **+0.051 ms on
-HL7/MLLP** — same machine, same certificate authority, same statistics — which
+In initial testing on the deprecated loopback harness, mutual TLS costs
+**+0.06 ms on MQTT** and **+0.051 ms on HL7/MLLP** — same machine, same certificate authority, same statistics — which
 suggests the cost is a property of the control rather than of the protocol.
 
 This is indicative, not controlled: the two runs differ in scale (60 against
 30 patients), and the plane-B figure bundles the connection cap, rate limit and
 ACL together with TLS. The GNS3 figures cannot be compared across environments
 either, because Debian's Mosquitto 2.0.11 negotiates TLS 1.3 there while the
-loopback broker used TLS 1.2.
+loopback broker used TLS 1.2. On GNS3, the platform of record, mutual TLS plus
+the ACL costs +0.133 ms on MQTT (E2b) and mutual TLS plus the allow-list
++0.103 ms on MLLP (E6a), both *p* = 0.00018 — the same order, though still not
+like for like, since the accompanying control differs.
 
 ### 5.4 The ward → clinical boundary
 
@@ -352,7 +368,8 @@ reading as it pivots, which is what allows the end-to-end latency to be
 separated into a ward leg (patient → adapter, 0.400 ms) and a bridge leg
 (adapter → consumer, 0.089–0.091 ms).
 
-The run is preliminary, at 3 repetitions against the completed experiments' 10.
+The run is preliminary: it was made in initial testing on the deprecated
+loopback harness, at 3 repetitions against the completed experiments' 10.
 End-to-end delivery is 1.00 under both the plain and the hardened posture, and
 the latencies (0.493 ms against 0.491 ms) have overlapping confidence
 intervals, so the result supports no claim in either direction. It is reported
@@ -445,7 +462,7 @@ Stated plainly, because several of them bound what the numbers mean.
    as a remote attacker's would be, and every node shares the GNS3 VM's two
    CPUs.
 4. **Scale.** GNS3 runs at 10 patients only; the 10/30/60 scaling curve comes
-   from the retired loopback harness. E2c and E2d have not been re-run on GNS3,
+   from the deprecated loopback harness, used only for initial testing. E2c and E2d have not been re-run on GNS3,
    and E2d is the sub-experiment carrying the efficacy result.
 5. **Timing depends on the host.** The 0.900 clock factor is a property of this
    host's hypervisor arrangement, not of GNS3. It is measured per sweep rather
@@ -484,15 +501,15 @@ from the GNS3 project file itself, so they show the topology that actually ran.
 figures in seconds to standing up the whole testbed.
 
 Two datasets could not be included: the loopback E6 raw data and the B→C
-boundary raw data were not preserved when the loopback harness was retired.
+boundary raw data were not preserved when the loopback harness was deprecated.
 Their summaries are the complete record and are marked as such.
 
 ---
 
 ## 9. Status and next steps
 
-**Complete:** E2 and E6, on loopback and on GNS3, with validity-checked runs
-and archived data.
+**Complete:** E2 and E6 on GNS3, the platform of record, with validity-checked
+runs and archived data; initial testing on the deprecated loopback harness.
 
 **Next, in order:**
 
